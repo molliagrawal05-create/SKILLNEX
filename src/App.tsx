@@ -4,7 +4,7 @@
  */
 
 import React from 'react';
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { AppStateProvider } from './context/AppStateContext';
 import { ToastContainer } from './components/ui/ToastContainer';
 import { LandingPage } from './pages/LandingPage';
@@ -28,7 +28,7 @@ import { AdminDashboardPage } from './pages/AdminDashboardPage';
 export default function App() {
   return (
     <AppStateProvider>
-      <BrowserRouter>
+      <HashRouter>
         <Routes>
           <Route path="/" element={<LandingPage />} />
           <Route path="/register" element={<RegisterPage />} />
@@ -50,7 +50,7 @@ export default function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
         <ToastContainer />
-      </BrowserRouter>
+      </HashRouter>
     </AppStateProvider>
   );
 }
