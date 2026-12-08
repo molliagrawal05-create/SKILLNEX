@@ -1,0 +1,6 @@
+{
+  "name": "SKILLNEX AI",
+  "description": "AI-Powered Industry-Aligned Skill Gap Analysis and Personalized Career Learning Path Generator",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
